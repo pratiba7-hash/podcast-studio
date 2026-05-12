@@ -37,3 +37,4 @@ python -m src.main
 - `.env` is excluded from version control by `.gitignore`.
 - `OPENAI_MODEL` defaults to `gpt-4o-mini` and `TTS_MODEL` defaults to `tts-1` if you do not set them.
 - If you want to use newer TTS voices like `cedar`, `marin`, or `verse`, switch `TTS_MODEL` to a newer model in `.env`.
+# podcast-studio
